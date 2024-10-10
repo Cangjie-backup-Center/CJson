@@ -1,9 +1,9 @@
-package CJson.serialization.adaptor
+macro package CJson.jsonmacro
 
 /*
 * The factory for json adaptors
 */
-public class JsonAdaptorFactory {
+class JsonAdaptorFactory {
     private let map: HashMap<String, JsonAdaptor> = HashMap()
     
     /*

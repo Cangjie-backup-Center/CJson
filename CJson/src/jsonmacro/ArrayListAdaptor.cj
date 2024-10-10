@@ -1,13 +1,15 @@
-package CJson.serialization.adaptor
+macro package CJson.jsonmacro
 
-public class HashSetAdaptor <: JsonCollectionAdaptorImpl {
+import std.ast.*
+
+class ArrayListAdaptor <: JsonCollectionAdaptorImpl {
     public init(defalutValueExprStore: DefaultValueExprStore, adaptorFactory: JsonAdaptorFactory) {
         super(defalutValueExprStore, adaptorFactory)
     }
     
     protected func insertValueExpr(valueReceiver_Tk: Tokens, genericVar_Tk: Tokens): Tokens {
         return quote(
-            $valueReceiver_Tk.put($genericVar_Tk)
+            $valueReceiver_Tk.append($genericVar_Tk)
         )
     }
 }

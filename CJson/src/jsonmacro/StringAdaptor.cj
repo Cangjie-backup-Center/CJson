@@ -1,6 +1,8 @@
-package CJson.serialization.adaptor
+macro package CJson.jsonmacro
 
-public class StringAdaptor <: Adaptor & JsonAdaptor {
+import std.ast.*
+
+class StringAdaptor <: Adaptor & JsonAdaptor {
     public init(defalutValueExprStore: DefaultValueExprStore) {
         super(defalutValueExprStore)
     }

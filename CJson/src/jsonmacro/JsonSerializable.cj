@@ -1,11 +1,6 @@
 macro package CJson.jsonmacro
 
-internal import std.collection.*
-internal import std.ast.*
-
-internal import CJson.serialization.*
-internal import CJson.serialization.adaptor.*
-internal import CJson.serialization.common.*
+import std.ast.*
 
 /*
 * Macro for inserting json serialization/deserialization func onto target class

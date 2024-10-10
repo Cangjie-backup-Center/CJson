@@ -1,30 +1,30 @@
-package CJson.serialization.common
+macro package CJson.jsonmacro
 
-public class AdaptorMissingException <: Exception {
+class AdaptorMissingException <: Exception {
     public init(message: String) {
         super(message)
     }
 }
 
-public class TypeInferrenceException <: Exception {
+class TypeInferrenceException <: Exception {
     public init(message: String) {
         super(message)
     }
 }
 
-public class TokenVerificationException <: Exception {
+class TokenVerificationException <: Exception {
     public init(message: String) {
         super(message)
     }
 }
 
-public class MacroExpansionException <: Exception {
+class MacroExpansionException <: Exception {
     public init(message: String) {
         super(message)
     }
 }
 
-public class MacroParameterException <: Exception {
+class MacroParameterException <: Exception {
     public init(message: String) {
         super(message)
     }

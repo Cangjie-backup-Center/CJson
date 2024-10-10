@@ -1,10 +1,10 @@
-package CJson.serialization
+macro package CJson.jsonmacro
 
-import CJson.serialization.adaptor.*
+import std.ast.*
 /*
 * The global configuration
 */
-public class GlobalConfig <: DefaultValueExprStore {
+class GlobalConfig <: DefaultValueExprStore {
     public let adaptorFactry = JsonAdaptorFactory()
     
     public let userDefinedVarMap : HashMap<String, String> = HashMap()

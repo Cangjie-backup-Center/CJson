@@ -1,9 +1,11 @@
-package CJson.serialization
+macro package CJson.jsonmacro
+
+import std.ast.*
 
 /*
 * Processor for decorated class
 */
-public open class ClassProcessor {
+open class ClassProcessor {
     protected var globalConfig: GlobalConfig
 
     public init(globalConfig: GlobalConfig) {

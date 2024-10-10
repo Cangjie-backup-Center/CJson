@@ -1,5 +1,7 @@
 macro package CJson.jsonmacro
 
+import std.ast.*
+
 /*
 * Macro for ignore the decorated var when doing json serialization/deserialization
 * @param input_Tk the target var

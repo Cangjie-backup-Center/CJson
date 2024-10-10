@@ -45,7 +45,7 @@ cjpm run
 
 ```shell
 [dependencies]
-  CJson = {git = "https://gitcode.com/Cangjie-TPC/CJson.git" branch = "master"}
+  CJson = {git = "https://gitcode.com/Cangjie-TPC/CJson.git", branch = "ohos-5.0"}
 ```
 
 ## 详见 Example/src的样例和CJson/src/test目录下的测试用例

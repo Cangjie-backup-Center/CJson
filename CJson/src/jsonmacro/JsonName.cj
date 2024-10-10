@@ -1,5 +1,6 @@
 macro package CJson.jsonmacro
 
+import std.ast.*
 
 /*
 * Macro for custom json var name mapping

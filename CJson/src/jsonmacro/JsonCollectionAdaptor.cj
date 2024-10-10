@@ -1,11 +1,11 @@
-package CJson.serialization.adaptor
+macro package CJson.jsonmacro
 
-internal import CJson.serialization.common.*
+import std.ast.*
 
 /*
 * Core implementation of JsonAdaptor for collections
 */
-public abstract class JsonCollectionAdaptorImpl <: Adaptor & JsonAdaptor {
+abstract class JsonCollectionAdaptorImpl <: Adaptor & JsonAdaptor {
     private var adaptorFactory: JsonAdaptorFactory
     
     public init(defalutValueExprStore: DefaultValueExprStore, adaptorFactory: JsonAdaptorFactory) {

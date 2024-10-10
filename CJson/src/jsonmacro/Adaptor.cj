@@ -1,9 +1,9 @@
-package CJson.serialization.adaptor
+macro package CJson.jsonmacro
 
-internal import std.ast.*
+import std.ast.*
 internal import std.collection.*
 
-public open class Adaptor {
+open class Adaptor {
     protected var thisType: Option<TypeNode> = None
     protected var defalutValueExprStore: DefaultValueExprStore
 

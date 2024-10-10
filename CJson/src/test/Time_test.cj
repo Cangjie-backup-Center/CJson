@@ -2,7 +2,6 @@ package CJson.test
 
 import std.time.DateTime
 
-internal import CJson.serialization.adaptor.*
 import CJson.jsonmacro.*
 import CJson.serialization.IJsonSerializable
 

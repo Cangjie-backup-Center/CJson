@@ -1,20 +1,22 @@
-package CJson.serialization.adaptor
+macro package CJson.jsonmacro
 
-public class BoolAdaptor <: Adaptor & JsonAdaptor {
+import std.ast.*
+
+class IntAdaptor <: Adaptor & JsonAdaptor {
     public init(defalutValueExprStore: DefaultValueExprStore) {
         super(defalutValueExprStore)
     }
-
+    
     public func fromJsonValue(valueReceiver_Tk: Tokens, jsonVar_Tk: Tokens, varIdentifierName: String): Tokens {
         super.fromJsonValueCore(valueReceiver_Tk, varIdentifierName, 
-            quote( $valueReceiver_Tk = $jsonVar_Tk.asBool().getValue() ),
-            quote( $valueReceiver_Tk = false ))
+            quote( $valueReceiver_Tk = $jsonVar_Tk.asInt().getValue() ),
+            quote( $valueReceiver_Tk = 0 ))
     }
-    
+
     public func toJsonValueFunc(valueVar_Tk: Tokens, funcName_Tk: Tokens, varIdentifierName: String): Tokens {
         return quote(
             func $funcName_Tk() {
-                return JsonBool($valueVar_Tk)
+                return JsonInt($valueVar_Tk)
             }
         )
     }

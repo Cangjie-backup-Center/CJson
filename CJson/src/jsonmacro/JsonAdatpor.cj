@@ -1,12 +1,11 @@
-package CJson.serialization.adaptor
+macro package CJson.jsonmacro
 
 import std.ast.*
-import std.{collection.Map, collection.HashMap}
 
 /*
 * Interface for json adaptor
 */
-public interface JsonAdaptor {
+interface JsonAdaptor {
     
     /*
     * Sets the type of the adaptor

@@ -1,9 +1,8 @@
-package CJson.serialization
+macro package CJson.jsonmacro
 
-internal import std.ast.*
-internal import std.collection.*
+import std.ast.*
 
-public struct ClassAndStructInfo {
+struct ClassAndStructInfo {
     public var varDeclList = ArrayList<VarDecl>()
     public var classModifier = ArrayList<Modifier>()
     public var classKeyWord = Token()

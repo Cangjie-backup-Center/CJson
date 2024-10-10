@@ -1,6 +1,8 @@
-package CJson.serialization.adaptor
+macro package CJson.jsonmacro
 
-public interface DefaultValueExprStore {
+import std.ast.*
+
+interface DefaultValueExprStore {
     func hasValueExpr(varIdentifierName: String): Bool
     func getValueExpr(varIdentifierName: String): Expr
 }

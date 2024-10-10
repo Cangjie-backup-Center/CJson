@@ -1,9 +1,11 @@
-package CJson.serialization
+macro package CJson.jsonmacro
+
+import std.ast.*
 
 /*
 *  The visitor for class-level vars for target class
 */
-public class ClassVarDeclVisitor <: Visitor {
+class ClassVarDeclVisitor <: Visitor {
     private var var_Tk_List: ArrayList<VarDecl> = ArrayList()
     private var defaultVarValueMap: Map<String, Expr> = HashMap()
 

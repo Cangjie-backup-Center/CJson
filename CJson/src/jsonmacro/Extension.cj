@@ -1,8 +1,8 @@
-package CJson.serialization.common
+macro package CJson.jsonmacro
 
 import std.ast.*
 
-public interface TokenExtesion {
+interface TokenExtesion {
 
 }
 

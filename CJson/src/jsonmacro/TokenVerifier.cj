@@ -1,9 +1,11 @@
-package CJson.serialization
+macro package CJson.jsonmacro
+
+import std.ast.*
 
 /*
 * Verifier for tokens
 */
-public class TokenVerifier {
+class TokenVerifier {
     /*
     * Verifies class decl token
     * @param input_Tk the token to verify

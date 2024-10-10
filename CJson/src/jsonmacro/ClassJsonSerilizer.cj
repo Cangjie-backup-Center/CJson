@@ -1,6 +1,8 @@
-package CJson.serialization
+macro package CJson.jsonmacro
 
-public class ClassJsonSerilizer <: ClassProcessor {
+import std.ast.*
+
+class ClassJsonSerilizer <: ClassProcessor {
     
     public init(globalConfig: GlobalConfig) {
         super(globalConfig)
