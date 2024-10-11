@@ -22,24 +22,15 @@ Json 序列化/反序列化工具，自动给被标记的类增加fromJson()和t
 ### 编译执行
 编译：
 ```shell
-cd CJson
 cjpm build
 ```
 
 单元测试：
 ```shell
-cd CJson
 cjpm test
 ```
 
-运行demo：
-```shell
-cd Example
-cjpm run
-单元测试：
-```
-
-### 如何使用
+### 如何集成
 
 在您代码仓的 cjpm.toml 文件中，需要新增加如下源码依赖：
 
@@ -48,7 +39,7 @@ cjpm run
   CJson = {git = "https://gitcode.com/Cangjie-TPC/CJson.git", branch = "ohos-5.0"}
 ```
 
-## 详见 Example/src的样例和CJson/src/test目录下的测试用例
+## 详见 CJson/src/test 目录下的测试用例
 
 ```swift
 package cjsonExample
@@ -59,7 +50,7 @@ internal import std.time.DateTime
 internal import std.collection.HashMap
 internal import encoding.json.*
 import CJson.jsonmacro.*
-import CJson.serialization.IJsonSerializable
+import CJson.IJsonSerializable
 
 //2. use @JsonSerializable to decorate target class
 @JsonSerializable

@@ -1,7 +1,7 @@
 package CJson.test
 
 import CJson.jsonmacro.*
-import CJson.serialization.IJsonSerializable
+import CJson.IJsonSerializable
 
 interface MyInterface {
     func rotate(): Unit

@@ -1,4 +1,4 @@
-package CJson.serialization
+package CJson
 
 public import encoding.json.JsonObject
 

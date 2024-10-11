@@ -8,7 +8,7 @@ internal import std.collection.*
 internal import std.io.*
 
 import CJson.jsonmacro.*
-import CJson.serialization.IJsonSerializable
+import CJson.IJsonSerializable
 
 @JsonSerializable
 class ClassWithCollction {

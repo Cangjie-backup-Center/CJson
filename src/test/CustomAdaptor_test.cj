@@ -2,7 +2,7 @@ package CJson.test
 
 import std.ast.*
 
-import CJson.serialization.IJsonSerializable
+import CJson.IJsonSerializable
 import CJson.jsonmacro.*
 import std.time.DateTime
 

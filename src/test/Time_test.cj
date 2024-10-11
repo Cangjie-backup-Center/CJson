@@ -3,7 +3,7 @@ package CJson.test
 import std.time.DateTime
 
 import CJson.jsonmacro.*
-import CJson.serialization.IJsonSerializable
+import CJson.IJsonSerializable
 
 @JsonSerializable
 class ClassWithTime {

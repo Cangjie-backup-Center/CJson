@@ -1,6 +1,6 @@
 package CJson.test
 
-import CJson.serialization.IJsonSerializable
+import CJson.IJsonSerializable
 import CJson.jsonmacro.*
 
 @JsonSerializable
