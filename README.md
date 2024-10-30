@@ -12,6 +12,8 @@ Json 序列化/反序列化工具，自动给被标记的类增加fromJson()和t
 
 - ⛳ 支持使用默认值，克服json中的缺失值
 
+- ⛳ 支持Option<T> type
+
 - 🛠️ 支持定制类的序列化和反序列化，通过直接实现或使用扩展实现IJsonSerializable<T>
 
 ### 接口说明
@@ -34,6 +36,13 @@ cjpm test
 
 在您代码仓的 cjpm.toml 文件中，需要新增加如下源码依赖：
 
+ **鸿蒙应用开发场景：**
+ ```shell
+[dependencies]
+  CJson = {git = "https://gitcode.com/Cangjie-TPC/CJson.git", branch = "ohos-5.0"}
+```
+  
+ **其他应用开发场景：**
 ```shell
 [dependencies]
   CJson = {git = "https://gitcode.com/Cangjie-TPC/CJson.git", branch = "ohos-5.0"}
