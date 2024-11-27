@@ -43,7 +43,7 @@ class ClassJsonSerilizer <: ClassProcessor {
         let varInfo = getVarInfo(var_Tk)
         var mappedNameValue = getMappedName(varInfo.name)
 
-        if (globalConfig.propAdaptorFactry.hasAdaptor(varInfo.identifier.toTokens().toString())) {
+        if (globalConfig.propAdaptorFactry.getAdaptorCount() > 0 && globalConfig.propAdaptorFactry.hasAdaptor(varInfo.identifier.toTokens().toString())) {
             //1. custom property with @JsonCust[Serializer]
             addCustProp(mappedNameValue, varInfo)
 

@@ -63,7 +63,7 @@ class ClassJsonDeserilizer <: ClassProcessor {
         var nodeJson_Tk = quote($jsonOjbectVar_Tk.get($mappedNameValue).getOrThrow())
         var valueReveiver_Tk = quote(ret.$(varInfo.identifier))
 
-        if (globalConfig.propAdaptorFactry.hasAdaptor(varInfo.identifier.toTokens().toString())) {
+        if (globalConfig.propAdaptorFactry.getAdaptorCount() > 0 && globalConfig.propAdaptorFactry.hasAdaptor(varInfo.identifier.toTokens().toString())) {
             //1. custom property with @JsonCust[Serializer]
             return getCustProp(nodeJson_Tk, varInfo)
         } else if (varInfo.typeName == "Option") {

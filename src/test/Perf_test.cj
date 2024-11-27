@@ -4,6 +4,7 @@ import std.unittest.*
 import std.unittest.testmacro.*
 import std.random.Random
 import std.math.*
+import std.time.*
 
 import CJson.*
 import CJson.jsonmacro.*
@@ -14,7 +15,7 @@ class MovieDataBase {
 
     public static func generateSample() {
         let movieCount = 100
-        let reviewCount = 100
+        let reviewCount = 300
         let random = Random()
 
         let db = MovieDataBase()
@@ -83,7 +84,13 @@ class TestPerf {
     //@Skip
     @TestCase
     func test_perf() {
-        let Db2 = MovieDataBase.fromJson(movieDataBase.toJson())
-        @Expect(true)
+        var start = MonoTime.now()
+
+        for (i in [0..5]) {
+            let Db2 = MovieDataBase.fromJson(movieDataBase.toJson())
+        }
+        
+        //uncomment the line below to see time taken, but the test case will fail
+        //@Assert("false", "time taken: ${(MonoTime.now() - start)/5}")
     }
 }
