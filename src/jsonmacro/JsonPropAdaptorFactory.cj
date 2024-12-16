@@ -1,5 +1,7 @@
 macro package CJson.jsonmacro
 
+import std.collection.HashMap
+
 /*
 * The factory for json adaptors
 */

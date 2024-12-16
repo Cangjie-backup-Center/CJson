@@ -1,7 +1,7 @@
 package CJson.test
 
+import CJson.*
 import CJson.jsonmacro.*
-import CJson.IJsonSerializable
 
 @JsonSerializable
 class ClassWithIgnore {   
