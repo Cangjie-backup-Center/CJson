@@ -16,7 +16,7 @@ public class JsonPropAdaptorFactory {
     * @param adaptor the adaptor to register
     */
     public func registrer(propName: String, serializer: String) {
-        map.put(propName, serializer)
+        map.add(propName, serializer)
     }   
 
     public func hasAdaptor(propName: String): Bool {

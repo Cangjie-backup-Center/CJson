@@ -10,7 +10,7 @@ macro package CJson.jsonmacro
 public macro JsonName(attr_Tk: Tokens, input_Tk: Tokens): Tokens {
     var decl = TokenVerifier.verifyVarDecl(input_Tk, Const.JSON_NAME_MARCO_NAME)
     
-    globalConfig.userDefinedVarMap.put(decl.identifier.value, checkVarNameAttr(attr_Tk))
+    globalConfig.userDefinedVarMap.add(decl.identifier.value, checkVarNameAttr(attr_Tk))
     
     return input_Tk
 }

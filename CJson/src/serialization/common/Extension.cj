@@ -3,11 +3,11 @@ package CJson.serialization.common
 import std.ast.*
 import std.collection.ArrayList
 
-public interface TokenExtesion {
-
+public interface TypeNodeExt {
+    func getTypeName(): String
 }
 
-extend TypeNode <: TokenExtesion {
+extend TypeNode <: TypeNodeExt {
 
     /*
     * Gets the type name
@@ -27,7 +27,11 @@ extend TypeNode <: TokenExtesion {
     }
 }
 
-extend VarDecl <: TokenExtesion {
+public interface VarDeclExt {
+    func getVarInfo(): VarInfo
+}
+
+extend VarDecl <: VarDeclExt {
 
     /*
      * Get info from VarDecl
@@ -54,7 +58,11 @@ extend VarDecl <: TokenExtesion {
     }
 }
 
-extend ArrayList<TypeNode> <: TokenExtesion {
+public interface ArrayListExt {
+    func flattenWithComma(): Tokens
+}
+
+extend ArrayList<TypeNode> <: ArrayListExt {
     public func flattenWithComma(): Tokens {
         var res_Tks = quote()
         for (typeNode in this) {

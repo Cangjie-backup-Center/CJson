@@ -88,11 +88,11 @@ public class TestSerialization {
         myClass.floatVar = 38.09
 
         var map: HashMap<String, JsonValue> = HashMap()
-        map.put("stringVar1", JsonString(myClass.stringVar1))
-        map.put("stringVar2_alias", JsonString(myClass.stringVar2))
-        map.put("intVar", JsonInt(myClass.intVar))
-        map.put("boolVar", JsonBool(myClass.boolVar))
-        map.put("floatVar", JsonFloat(myClass.floatVar))
+        map.add("stringVar1", JsonString(myClass.stringVar1))
+        map.add("stringVar2_alias", JsonString(myClass.stringVar2))
+        map.add("intVar", JsonInt(myClass.intVar))
+        map.add("boolVar", JsonBool(myClass.boolVar))
+        map.add("floatVar", JsonFloat(myClass.floatVar))
 
         @Assert(JsonObject(map).toString(), myClass.toJson())
     }

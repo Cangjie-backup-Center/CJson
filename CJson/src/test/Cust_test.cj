@@ -25,7 +25,7 @@ class CustDateTimeSerializer <: IJsonValueSerializable<DateTime> {
     }
 
     public static func fromJsonValue(json: JsonValue): DateTime {
-        let time = DateTime.parse(json.asString().getValue().trimLeft("\"").trimRight("\""))
+        let time = DateTime.parse(json.asString().getValue().trimStart("\"").trimEnd("\""))
         return time.addYears(-1)
     }
 
