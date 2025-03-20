@@ -28,6 +28,9 @@
   src-dir = ""
   target-dir = ""
 
+[package.package-configuration."CJson.example.demo"]
+  output-type = "executable"
+
 [profile]
   [profile.build]
     incremental = true
