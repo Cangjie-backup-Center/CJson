@@ -37,6 +37,11 @@ cjpm build
 cjpm test
 ```
 
+运行Demo：
+```shell
+cjpm run
+```
+
 ### 如何集成
 
 在您代码仓的 cjpm.toml 文件中，需要新增加如下源码依赖：
