@@ -1,9 +1,8 @@
 package CJson
 
-internal import encoding.json.*
+internal import stdx.encoding.json.*
 
 import std.time.DateTime
-import std.convert.*
 internal import std.collection.*
 
 public interface IJsonSerializable<T> <: IJsonValueSerializable<T> {
@@ -158,7 +157,7 @@ extend<T> ArrayList<T> <: IJsonValueSerializable<ArrayList<T>> where T <: IJsonV
             case JsonArray =>
                 let jv = value.asArray()
                 for(i in jv.getItems()) {
-                    res.append(T.fromJsonValue(i))
+                    res.add(T.fromJsonValue(i))
                 }
             case _ => ()
         }
@@ -181,7 +180,7 @@ extend<T> HashSet<T> <: IJsonValueSerializable<HashSet<T>> where T <: IJsonValue
             case JsonArray =>
                 let jv = value.asArray()
                 for(i in jv.getItems()) {
-                    res.put(T.fromJsonValue(i))
+                    res.add(T.fromJsonValue(i))
                 }
             case _ => ()
             }
@@ -204,7 +203,7 @@ extend<K, V> HashMap<K, V> <: IJsonValueSerializable<HashMap<K, V>> where K <: T
             case JsonObject =>
                 let jv = value.asObject()
                 for ((x, y) in jv.getFields()) {
-                    res.put(K.fromJsonValue(JsonString(x)), V.fromJsonValue(y))
+                    res.add(K.fromJsonValue(JsonString(x)), V.fromJsonValue(y))
                 }
             case _ => ()
         }

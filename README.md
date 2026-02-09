@@ -60,7 +60,7 @@ internal import std.time.DateTime
 
 //1. the following three packages must be imported by decoraetd class/struct, or by it's belonging package
 internal import std.collection.HashMap
-internal import encoding.json.*
+internal import stdx.encoding.json.*
 import CJson.jsonmacro.*
 import CJson.IJsonSerializable
 

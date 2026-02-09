@@ -19,14 +19,14 @@ public class CustomTime {
 extend CustomTime <: IJsonValueSerializable<CustomTime> {
     public static func fromJsonValue(json: JsonValue): CustomTime {
         let custString = json.asObject().get("value").getOrThrow().asString().getValue()
-        let time = DateTime.parse(custString.trimLeft("CUST_"))
+        let time = DateTime.parse(custString.trimStart("CUST_"))
         return CustomTime(time)
     }
 
     public func toJsonValue(): JsonValue {
         var map: HashMap < String , JsonValue >= HashMap()
         let s = "CUST_"
-        map.put("value", JsonString(String.join(s, this.value.toString()))) 
+        map.add("value", JsonString(String.join(s, this.value.toString()))) 
         return JsonObject(map)
     }
 }

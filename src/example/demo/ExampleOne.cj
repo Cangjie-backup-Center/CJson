@@ -4,7 +4,7 @@ internal import std.time.DateTime
 
 //1. the following three packages must be imported by decoraetd class/struct, or by it's belonging package
 internal import std.collection.HashMap
-internal import encoding.json.*
+internal import stdx.encoding.json.*
 import CJson.jsonmacro.*
 import CJson.*
 
@@ -15,7 +15,7 @@ class CustDateTimeSerializer <: IJsonValueSerializable<DateTime> {
     }
 
     public static func fromJsonValue(json: JsonValue): DateTime {
-        let time = DateTime.parse(json.asString().getValue().trimLeft("\"").trimRight("\""))
+        let time = DateTime.parse(json.asString().getValue().trimStart("\"").trimEnd("\""))
         return time.addYears(-1)
     }
 

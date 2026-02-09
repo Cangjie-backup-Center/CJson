@@ -38,7 +38,7 @@ class ClassVarDeclVisitor <: Visitor {
     */
     private func setDefaultValue(varDecl_Tk: VarDecl): Unit { 
         try {
-            defaultVarValueMap.put(varDecl_Tk.identifier.value, varDecl_Tk.expr)
+            defaultVarValueMap.add(varDecl_Tk.identifier.value, varDecl_Tk.expr)
         } catch (_: ASTException) {
             ()
         }
@@ -52,7 +52,7 @@ class ClassVarDeclVisitor <: Visitor {
     override public func visit(varDecl: VarDecl) {
         if (!globalConfig.ignoredVarSet.contains(varDecl.identifier.value)) {
             setDefaultValue(varDecl)
-            var_Tk_List.append(varDecl)
+            var_Tk_List.add(varDecl)
         }
     }
 

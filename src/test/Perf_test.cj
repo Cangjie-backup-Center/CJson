@@ -29,9 +29,9 @@ class MovieDataBase {
                 review.title = "review-${k}"
                 review.score = random.nextInt64(100)
                 review.content = MovieDataBase.generateMovieReview()
-                movie.reviews.append(review)
+                movie.reviews.add(review)
             }
-            db.movies.append(movie)
+            db.movies.add(movie)
         }
 
         return db

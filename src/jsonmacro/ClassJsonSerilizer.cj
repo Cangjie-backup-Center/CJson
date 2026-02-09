@@ -60,23 +60,23 @@ class ClassJsonSerilizer <: ClassProcessor {
         var identString = varInfo.identifier.toTokens().toString()
         let serializer_Tk = Token(TokenKind.IDENTIFIER, globalConfig.propAdaptorFactry.getAdaptor(identString))
         return quote(
-            map.put($key, $serializer_Tk(this.$(varInfo.identifier)).toJsonValue())
+            map.add($key, $serializer_Tk(this.$(varInfo.identifier)).toJsonValue())
         )
     }
 
     private func addOptionPorp(key: String, varInfo: VarInfo): Tokens {
         return quote(
             if (let Some(v) <- this.$(varInfo.identifier)) {
-                map.put($key, v.toJsonValue())
+                map.add($key, v.toJsonValue())
             } else {
-                map.put($key, JsonNull())
+                map.add($key, JsonNull())
             }
         )
     }
 
     private func addProp(key: String, varInfo: VarInfo): Tokens {
         return quote(
-            map.put($key, this.$(varInfo.identifier).toJsonValue())
+            map.add($key, this.$(varInfo.identifier).toJsonValue())
         )
     }
 }

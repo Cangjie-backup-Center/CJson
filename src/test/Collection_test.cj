@@ -3,7 +3,7 @@ package CJson.test
 import std.unittest.*
 import std.unittest.testmacro.*
 
-internal import encoding.json.*
+internal import stdx.encoding.json.*
 internal import std.collection.*
 internal import std.io.*
 

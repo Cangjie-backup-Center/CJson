@@ -39,9 +39,9 @@ public class TestCustomName {
         myClass.intVar = 10
 
         var map: HashMap<String, JsonValue> = HashMap()
-        map.put("stringVar1", JsonString(myClass.stringVar1))
-        map.put("stringVar2_alias", JsonString(myClass.stringVar2))
-        map.put("intVar", JsonInt(myClass.intVar))
+        map.add("stringVar1", JsonString(myClass.stringVar1))
+        map.add("stringVar2_alias", JsonString(myClass.stringVar2))
+        map.add("intVar", JsonInt(myClass.intVar))
 
         @Assert(JsonObject(map).toString(), myClass.toJson())
     }
